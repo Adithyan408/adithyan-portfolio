@@ -18,7 +18,7 @@ const groups = [
     {
         title: 'Tools',
         tone: 'dark',
-        items: ['Postman', 'Git', 'GitHub', 'Docker', 'VS Code', 'Linux', 'CI/CD'],
+        items: ['Postman', 'Git', 'GitHub', 'Docker', 'VS Code', 'Linux', 'CI/CD', 'RabbitMQ'],
     },
     {
         title: 'Cloud & DB',
@@ -28,9 +28,9 @@ const groups = [
             'MongoDB',
             'Redis',
             'AWS',
-            'GraphQL',
             'Prisma',
             'Supabase',
+            'Drizzle'
         ],
     },
     {
@@ -44,6 +44,7 @@ const groups = [
             'Design Patterns',
             'Code Review',
             'System Design',
+            'Microservices architecture '
         ],
     },
     {
