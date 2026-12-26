@@ -44,6 +44,11 @@ export default function Projects() {
           A showcase of full-stack web applications, developer tooling, and distributed systems
           I've architected and built. Click any card to explore deep-dive details.
         </p>
+        <p className="projects-note">
+          <strong>Note:</strong> The applications are hosted on free-tier hosting services and may
+          experience slight delays during initial loading. Thank you for your patience and
+          understanding.
+        </p>
       </header>
 
       {/* Projects Grid */}
