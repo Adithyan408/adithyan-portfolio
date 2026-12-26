@@ -2,6 +2,7 @@ import multiDbImg from '../assets/projects/multiDB.png'
 import readoneImg from '../assets/projects/readone.png'
 import lmsImg from '../assets/projects/lms-home.png'
 import readnestImg from '../assets/projects/readnestImg.png'
+import smartHireImg from "../assets/projects/smarthire.png"
 
 export interface Project {
   id: string
@@ -18,7 +19,7 @@ export interface Project {
   year: string
   role: string
   status: 'Completed' | 'Active' | 'In Progress'
-  projectType: 'Freelance' | 'Personal Project'
+  projectType: 'Freelance' | 'Personal Project' | 'Team Project' 
   // Extra detailed fields for the Project Details page:
   longDescription: string
   keyFeatures: string[]
@@ -157,11 +158,11 @@ export const projects: Project[] = [
     description:
       'ReadNest is an e-commerce book-selling application integrated with a blogging platform, designed to build a community for readers and writers.',
     image: readnestImg,
-    githubLink: 'https://github.com/adithyanks/readnest',
-    liveLink: 'https://www.readnest.shop/',
+    githubLink: 'https://github.com/Adithyan408/RN-server',
+    liveLink: 'https://readnest-client.vercel.app/',
     icon: '✍️',
     coverColor: '#8b5cf6',
-    technologies: ['EJS', 'Node', 'Express', 'MongoDB', 'CSS Modules'],
+    technologies: ['React', 'Typescript', 'Node', 'Express', 'MongoDB', 'CSS Modules', 'Redis'],
     category: 'E-commerce ',
     year: '2025',
     role: 'Solo Creator',
@@ -181,11 +182,71 @@ export const projects: Project[] = [
       'Solution: Implemented structured checkout session management with Razorpay, COD, and wallet payment flows, including payment retry handling.',
     ],
     architecture:
-      'ReadNest follows a layered client–server architecture with an MVC-based application structure, integrating e-commerce and blogging modules with MongoDB, caching/session support, and third-party payment and media services.',
+      'Developed ReadNest using React and TypeScript for the frontend and a layered, repository-based architecture for the backend, integrating MongoDB for data persistence, Redis for caching, and third-party services for payment processing and media management.',
     metrics: [
       { label: 'Typing Latency', value: '< 8ms' },
       { label: 'Active Users', value: '1,200+' },
       { label: 'GitHub Stars', value: '140+' },
     ],
   },
+  {
+  id: 'smarthire-ai',
+  heading: 'SmartHire AI',
+  tagline: 'AI-Powered Recruitment and Live Technical Interview Platform',
+  description:
+    'SmartHire AI is an AI-powered recruitment platform designed to streamline hiring through automated resume screening, real-time technical interviews, coding assessments, and intelligent candidate evaluation.',
+  image: smartHireImg,
+  githubLink: 'https://github.com/Team-SmartHire-AI',
+  liveLink: '',
+  icon: '🤖',
+  coverColor: '#6366f1',
+  technologies: [
+    'React',
+    'TypeScript',
+    'Node.js',
+    'Express.js',
+    'PostgreSQL',
+    'MongoDB',
+    'RabbitMQ',
+    'Docker',
+    'Drizzle ORM',
+    'REST API',
+    'LLM',
+    'GitHub Actions',
+    'Vitest',
+    'Playwright'
+  ],
+  category: 'AI & Recruitment SaaS',
+  year: '2026',
+  role: 'Full Stack Developer',
+  status: 'In Progress',
+  projectType: 'Team Project',
+  longDescription:
+    'SmartHire AI is an AI-powered recruitment and technical assessment platform designed to automate and streamline the end-to-end hiring process. The platform enables organizations to publish job vacancies, manage recruitment pipelines, and evaluate candidates through AI-driven resume screening, adaptive technical interviews, and live coding assessments. Candidates can create professional profiles, apply for jobs, attend AI-powered interviews, and track their application progress. The system combines real-time proctoring, automated performance evaluation, and structured candidate scorecards to support informed hiring decisions. Built using an event-driven microservices architecture, SmartHire AI is designed for scalability, maintainability, security, and independent service development.',
+  keyFeatures: [
+    'AI-Powered Resume Screening: Analyzes candidate resumes against job requirements using semantic matching, qualification analysis, and automated scoring to identify suitable candidates.',
+
+    'Live AI Technical Interviews: Conducts adaptive technical interviews using conversational AI, real-time speech recognition, dynamic question generation, and context-aware follow-up questions.',
+
+    'Live Coding Assessments: Provides a browser-based coding environment with sandboxed code execution, automated test cases, and performance analysis.',
+
+    'Intelligent Interview Evaluation: Generates structured candidate scorecards based on technical knowledge, problem-solving ability, communication skills, and coding performance.',
+
+    'Automated Proctoring: Monitors camera, microphone, and browser activities to identify potential assessment integrity violations and generate incident reports for recruiter review.',
+
+    'Multi-Tenant Organization Management: Enables organizations to manage recruitment teams, role-based permissions, job postings, hiring workflows, and subscription plans.',
+
+    'Recruitment Pipeline Management: Supports job publishing, candidate applications, automated shortlisting, interview scheduling, and hiring-stage progression.',
+
+    'Secure Authentication and Notifications: Supports email OTP verification, OAuth authentication, JWT-based session management, password recovery, and event-driven notifications.'
+  ],
+  challenges: [],
+  architecture:
+    'SmartHire AI follows an event-driven microservices architecture with a centralized API Gateway and a database-per-service strategy. Individual services are structured using Clean Architecture or the Repository Pattern, with dependency injection and separation of concerns. RabbitMQ enables asynchronous inter-service communication, while PostgreSQL and MongoDB support service-specific persistence requirements. Docker-based infrastructure, automated testing, and CI workflows support consistent development and independent service deployment.',
+  metrics: [
+    { label: 'Microservices', value: '7' },
+    { label: 'Functional Modules', value: '15' },
+    { label: 'User Roles', value: '3' },
+  ],
+},
 ]
